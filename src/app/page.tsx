@@ -3,7 +3,7 @@ import {
   certifications,
   focusAreas,
   journey,
-  portfolioPlaceholders,
+  portfolioProjects,
   skillGroups,
 } from "@/lib/profile-data";
 
@@ -13,7 +13,7 @@ export default function Home() {
       <div className="bg-orb bg-orb-left" />
       <div className="bg-orb bg-orb-right" />
 
-      <header className="reveal sticky top-0 z-20 border-b border-white/10 bg-[#070d1fcc]/70 backdrop-blur-xl">
+      <header className="reveal sticky top-0 z-20 border-b border-white/10 bg-[#1a3050cc]/70 backdrop-blur-xl">
         <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4 md:px-10">
           <p className="brand-name text-sm uppercase tracking-[0.2em] text-slate-200">
             Juan Pablo Fernandez Delgado
@@ -161,20 +161,37 @@ export default function Home() {
 
         <section id="portfolio" className="reveal section-panel section-delay-3">
           <div className="section-heading">
-            <p className="eyebrow">Portfolio</p>
-            <h2>Case studies landing soon.</h2>
+            <p className="eyebrow">Portfolio — Vibe Engineering</p>
+            <h2>Full-stack products built with AI-assisted development.</h2>
           </div>
           <p className="section-text">
-            This section is prepared for future project deep dives. Each case
-            study will document business context, architecture decisions, and
-            measurable impact.
+            These projects were created using vibe coding and vibe engineering
+            — leveraging AI tools like Claude, Cursor, and prompt-driven
+            workflows to rapidly prototype, iterate, and ship production-ready
+            web applications. Each project demonstrates end-to-end delivery:
+            from concept to deployment on modern edge platforms.
           </p>
-          <div className="mt-5 grid gap-3 md:grid-cols-3">
-            {portfolioPlaceholders.map((project) => (
+          <div className="mt-5 grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+            {portfolioProjects.map((project) => (
               <article key={project.title} className="portfolio-card">
+                <div className="portfolio-card-header">
+                  <span className="platform-badge">{project.platform}</span>
+                </div>
                 <h3>{project.title}</h3>
                 <p className="section-text">{project.description}</p>
-                <span className="soon-pill">Coming Soon</span>
+                <div className="portfolio-tech">
+                  {project.tech.map((t) => (
+                    <span key={t} className="tech-tag">{t}</span>
+                  ))}
+                </div>
+                <a
+                  href={project.url}
+                  className="portfolio-link"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View Live Project →
+                </a>
               </article>
             ))}
           </div>

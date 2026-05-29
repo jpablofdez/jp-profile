@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 :root {
-  --background: #081326;
-  --foreground: #e8f2ff;
-  --panel: rgba(11, 24, 44, 0.82);
-  --panel-border: rgba(117, 170, 236, 0.26);
+  --background: #162640;
+  --foreground: #edf3fc;
+  --panel: rgba(32, 52, 80, 0.75);
+  --panel-border: rgba(140, 185, 240, 0.32);
   --accent-gcp: #4285f4;
   --accent-okta: #007dc1;
   --accent-devops: #36b37e;
@@ -25,11 +25,11 @@ body {
   margin: 0;
   min-height: 100vh;
   background:
-    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-    radial-gradient(1000px circle at 12% 0%, rgba(66, 133, 244, 0.22), transparent 50%),
-    radial-gradient(850px circle at 100% 2%, rgba(0, 125, 193, 0.2), transparent 52%),
-    linear-gradient(165deg, #050d1a 0%, #0a1a33 48%, #071326 100%);
+    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    radial-gradient(1000px circle at 12% 0%, rgba(66, 133, 244, 0.18), transparent 50%),
+    radial-gradient(850px circle at 100% 2%, rgba(0, 125, 193, 0.16), transparent 52%),
+    linear-gradient(165deg, #182c46 0%, #1e3456 48%, #162640 100%);
   background-size:
     36px 36px,
     36px 36px,
@@ -84,10 +84,10 @@ body {
   position: relative;
   overflow: hidden;
   border: 1px solid var(--panel-border);
-  background: linear-gradient(145deg, rgba(9, 20, 38, 0.9), rgba(13, 28, 52, 0.82));
+  background: linear-gradient(145deg, rgba(28, 48, 76, 0.9), rgba(34, 56, 86, 0.82));
   box-shadow:
-    0 30px 65px rgba(2, 8, 20, 0.64),
-    inset 0 1px 0 rgba(178, 214, 255, 0.18);
+    0 30px 65px rgba(8, 16, 32, 0.45),
+    inset 0 1px 0 rgba(178, 214, 255, 0.2);
   padding: clamp(1.3rem, 3.2vw, 2.3rem);
   border-radius: 1.2rem;
 }
@@ -139,7 +139,7 @@ body {
   display: inline-flex;
   border-radius: 999px;
   border: 1px solid rgba(139, 194, 255, 0.34);
-  background: rgba(9, 25, 48, 0.8);
+  background: rgba(28, 48, 72, 0.8);
   padding: 0.36rem 0.75rem;
   font-size: 0.73rem;
   font-weight: 600;
@@ -191,7 +191,7 @@ body {
 .metric-card {
   border-radius: 1rem;
   border: 1px solid rgba(139, 194, 255, 0.22);
-  background: rgba(6, 16, 31, 0.7);
+  background: rgba(26, 44, 68, 0.7);
   padding: 1rem;
 }
 
@@ -214,7 +214,7 @@ body {
   background: var(--panel);
   backdrop-filter: blur(6px);
   padding: clamp(1.2rem, 2.6vw, 2rem);
-  box-shadow: 0 24px 55px rgba(2, 5, 15, 0.5);
+  box-shadow: 0 24px 55px rgba(8, 14, 28, 0.4);
 }
 
 .section-heading h2 {
@@ -290,8 +290,8 @@ body {
 .skill-card,
 .portfolio-card {
   border-radius: 0.9rem;
-  border: 1px solid rgba(255, 255, 255, 0.11);
-  background: rgba(7, 13, 28, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(28, 46, 72, 0.7);
   padding: 1rem;
 }
 
@@ -307,22 +307,79 @@ body {
   display: inline-flex;
   border-radius: 999px;
   border: 1px solid rgba(139, 194, 255, 0.3);
-  background: rgba(9, 24, 47, 0.66);
+  background: rgba(28, 48, 74, 0.66);
   padding: 0.4rem 0.7rem;
   font-size: 0.76rem;
   color: #dde8fd;
 }
 
-.soon-pill {
+.portfolio-card {
+  display: flex;
+  flex-direction: column;
+  transition: border-color 220ms ease, transform 220ms ease;
+}
+
+.portfolio-card:hover {
+  border-color: rgba(103, 203, 152, 0.5);
+  transform: translateY(-2px);
+}
+
+.portfolio-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.55rem;
+}
+
+.platform-badge {
   display: inline-flex;
-  margin-top: 0.9rem;
   border-radius: 999px;
-  background: rgba(249, 171, 0, 0.16);
-  padding: 0.25rem 0.55rem;
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.65rem;
+  font-weight: 650;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: #ffd37e;
+}
+
+.platform-badge {
+  background: rgba(54, 179, 126, 0.18);
+  color: #7ee8b8;
+  border: 1px solid rgba(54, 179, 126, 0.35);
+}
+
+.portfolio-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.7rem;
+}
+
+.tech-tag {
+  display: inline-flex;
+  border-radius: 999px;
+  border: 1px solid rgba(139, 194, 255, 0.2);
+  background: rgba(28, 48, 72, 0.5);
+  padding: 0.2rem 0.5rem;
+  font-size: 0.66rem;
+  color: #b8d4f7;
+  letter-spacing: 0.04em;
+}
+
+.portfolio-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 0.85rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #8bc2ff;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.portfolio-link:hover {
+  color: #67cb98;
 }
 
 .contact-link {
@@ -330,7 +387,7 @@ body {
   text-decoration: none;
   border-radius: 0.7rem;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  background: rgba(5, 10, 22, 0.64);
+  background: rgba(26, 40, 62, 0.64);
   padding: 0.8rem 0.9rem;
   color: #e8f0ff;
   transition: border-color 180ms ease, color 180ms ease;
@@ -345,7 +402,7 @@ a.contact-link:hover {
   margin-top: 1rem;
   border-radius: 0.95rem;
   border: 1px solid rgba(139, 194, 255, 0.24);
-  background: rgba(6, 16, 31, 0.72);
+  background: rgba(26, 42, 66, 0.72);
   padding: 0.95rem;
 }
 
@@ -358,7 +415,7 @@ a.contact-link:hover {
 .chat-chip {
   border-radius: 999px;
   border: 1px solid rgba(139, 194, 255, 0.32);
-  background: rgba(8, 24, 47, 0.78);
+  background: rgba(28, 48, 72, 0.78);
   color: #d8e7ff;
   font-size: 0.75rem;
   letter-spacing: 0.02em;
@@ -394,7 +451,7 @@ a.contact-link:hover {
 }
 
 .chat-assistant {
-  background: rgba(11, 28, 52, 0.86);
+  background: rgba(30, 50, 76, 0.86);
 }
 
 .chat-user {
@@ -427,7 +484,7 @@ a.contact-link:hover {
   width: 100%;
   border-radius: 0.75rem;
   border: 1px solid rgba(139, 194, 255, 0.35);
-  background: rgba(5, 15, 29, 0.92);
+  background: rgba(22, 38, 58, 0.92);
   color: #e8f2ff;
   font: inherit;
   resize: vertical;
