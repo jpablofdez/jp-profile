@@ -80,6 +80,10 @@ export const skillGroups = [
     title: "Security and IAM",
     items: "Okta, Auth0, ServiceNow, Active Directory, Access Management",
   },
+  {
+    title: "Vibe Engineering",
+    items: "Claude AI, Cursor IDE, Prompt Engineering, AI-Assisted Development, Rapid Prototyping, Vercel, Cloudflare Workers/Pages",
+  },
 ] as const;
 
 export const certifications = [
@@ -93,23 +97,49 @@ export const focusAreas = [
   "GCP Platform Engineering",
   "Okta Identity Security",
   "DevOps Automation",
+  "Vibe Engineering & AI-Assisted Dev",
 ] as const;
 
-export const portfolioPlaceholders = [
+export const portfolioProjects = [
   {
-    title: "Cloud Reliability Blueprint",
+    title: "J&P Security — Risk Diagnostic Platform",
     description:
-      "Future case study: end-to-end reliability engineering model with SLOs, incident patterns, and postmortem strategy.",
+      "Cybersecurity risk assessment platform built on NIST CSF 2.0 and ISO 27001. Features AI-powered diagnostic assistant, tier-based maturity scoring, gap analysis, and PDF report generation.",
+    tech: ["Next.js", "React", "AI Assistant", "PDF Generation"],
+    url: "https://rsa-web-three.vercel.app/",
+    platform: "Vercel",
   },
   {
-    title: "Identity Automation Framework",
+    title: "AI Content Generator",
     description:
-      "Future case study: enterprise IAM automation architecture across Okta, Auth0, and ticketing workflows.",
+      "AI-powered content creation tool that generates blog posts, social media captions, marketing emails, and product descriptions with customizable tone and length controls.",
+    tech: ["Next.js", "AI/LLM Integration", "Prompt Engineering"],
+    url: "https://ai-content-generator-henna-gamma.vercel.app/",
+    platform: "Vercel",
   },
   {
-    title: "Analytics Modernization Program",
+    title: "Fit Prompted — AI Training Platform",
     description:
-      "Future case study: ETL modernization, data quality controls, and business KPI acceleration on GCP.",
+      "Intelligent AI training and predictive analytics platform with dark/light theme support, user state management, and server-side rendering for optimal performance.",
+    tech: ["Next.js", "React", "TypeScript", "AI Analytics"],
+    url: "https://portal-web-eta-six.vercel.app/",
+    platform: "Vercel",
+  },
+  {
+    title: "Boutique Aura — Digital Commerce",
+    description:
+      "Minimalist digital boutique with product catalog, favorites system, and WhatsApp integration for direct customer reservations. Designed for elegant fashion retail.",
+    tech: ["Next.js", "Cloudflare Workers", "WhatsApp API"],
+    url: "https://aurashop-web.jpablofdez.workers.dev/",
+    platform: "Cloudflare",
+  },
+  {
+    title: "TripGuardian — Travel Security",
+    description:
+      "Travel safety and guardian coordination platform deployed on Cloudflare Pages for edge-first performance and global availability.",
+    tech: ["Next.js", "Cloudflare Pages", "Edge Computing"],
+    url: "https://comando-adl.pages.dev/",
+    platform: "Cloudflare",
   },
 ] as const;
 
@@ -158,6 +188,15 @@ Certifications:
 Education:
 - Master’s in Database Technologies, CENFOTEC University (2017)
 - Bachelor in Systems Engineering, Fidelitas University (2011)
+
+Vibe Engineering Portfolio (AI-Assisted Development Projects):
+- J&P Security (https://rsa-web-three.vercel.app/) — Cybersecurity risk diagnostic platform using NIST CSF 2.0 and ISO 27001. AI-powered assistant, maturity scoring, gap analysis, PDF reports. Deployed on Vercel.
+- AI Content Generator (https://ai-content-generator-henna-gamma.vercel.app/) — AI content creation tool for blogs, social media, emails, product descriptions. Customizable tone and length. Deployed on Vercel.
+- Fit Prompted (https://portal-web-eta-six.vercel.app/) — AI training and predictive analytics platform with dark/light themes and SSR. Deployed on Vercel.
+- Boutique Aura (https://aurashop-web.jpablofdez.workers.dev/) — Minimalist digital boutique with product catalog, favorites, and WhatsApp integration. Deployed on Cloudflare Workers.
+- TripGuardian (https://comando-adl.pages.dev/) — Travel safety and guardian coordination platform. Deployed on Cloudflare Pages.
+
+All portfolio projects were built using vibe coding and vibe engineering — AI-assisted development workflows using Claude, Cursor, and prompt-driven development to rapidly ship production-ready web apps.
 
 Languages:
 - Spanish (Native)
