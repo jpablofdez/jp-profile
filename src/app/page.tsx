@@ -37,7 +37,7 @@ export default function Home() {
         <section className="hero">
           <div className="hero-main">
             <p className="hero-role">
-              Cloud Software Engineer | DevOps | Site Reliability
+              AI &amp; Cloud Solutions Architect | DevOps | Security &amp; IAM
             </p>
             <h1 className="hero-title">
               Enterprise-grade delivery with an engineering edge.
@@ -168,13 +168,13 @@ export default function Home() {
         </section>
 
         <section id="portfolio" className="spec">
-          <p className="spec-label">Portfolio — Vibe Engineering</p>
+          <p className="spec-label">Portfolio — AI-Assisted Engineering</p>
           <div className="spec-body">
             <h2 className="spec-title">
               Full-stack products built with AI-assisted development.
             </h2>
             <p className="prose prose-lead">
-              These projects were created using vibe coding and vibe engineering
+              These projects were created through AI-assisted engineering
               — leveraging AI tools like Claude, Cursor, and prompt-driven
               workflows to rapidly prototype, iterate, and ship production-ready
               web applications. Each project demonstrates end-to-end delivery:
@@ -226,7 +226,7 @@ export default function Home() {
 
         <footer className="site-footer">
           <p>
-            Juan Pablo Fernandez Delgado | Cloud Software Engineer | DevOps
+            Juan Pablo Fernandez Delgado | AI &amp; Cloud Solutions Architect | DevOps
             Engineer
           </p>
         </footer>
