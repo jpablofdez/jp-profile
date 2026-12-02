@@ -81,7 +81,7 @@ export const skillGroups = [
     items: "Okta, Auth0, ServiceNow, Active Directory, Access Management",
   },
   {
-    title: "Vibe Engineering",
+    title: "AI-Assisted Engineering",
     items: "Claude AI, Cursor IDE, Prompt Engineering, AI-Assisted Development, Rapid Prototyping, Vercel, Cloudflare Workers/Pages",
   },
 ] as const;
@@ -97,7 +97,7 @@ export const focusAreas = [
   "GCP Platform Engineering",
   "Okta Identity Security",
   "DevOps Automation",
-  "Vibe Engineering & AI-Assisted Dev",
+  "AI-Assisted Engineering",
 ] as const;
 
 export const portfolioProjects = [
@@ -189,14 +189,14 @@ Education:
 - Master’s in Database Technologies, CENFOTEC University (2017)
 - Bachelor in Systems Engineering, Fidelitas University (2011)
 
-Vibe Engineering Portfolio (AI-Assisted Development Projects):
+AI-Assisted Engineering Portfolio:
 - J&P Security (https://rsa-web-three.vercel.app/) — Cybersecurity risk diagnostic platform using NIST CSF 2.0 and ISO 27001. AI-powered assistant, maturity scoring, gap analysis, PDF reports. Deployed on Vercel.
 - AI Content Generator (https://ai-content-generator-henna-gamma.vercel.app/) — AI content creation tool for blogs, social media, emails, product descriptions. Customizable tone and length. Deployed on Vercel.
 - Fit Prompted (https://portal-web-eta-six.vercel.app/) — AI training and predictive analytics platform with dark/light themes and SSR. Deployed on Vercel.
 - Boutique Aura (https://aurashop-web.jpablofdez.workers.dev/) — Minimalist digital boutique with product catalog, favorites, and WhatsApp integration. Deployed on Cloudflare Workers.
 - TripGuardian (https://comando-adl.pages.dev/) — Travel safety and guardian coordination platform. Deployed on Cloudflare Pages.
 
-All portfolio projects were built using vibe coding and vibe engineering — AI-assisted development workflows using Claude, Cursor, and prompt-driven development to rapidly ship production-ready web apps.
+All portfolio projects were built through AI-assisted engineering — development workflows using Claude, Cursor, and prompt-driven development to rapidly ship production-ready web apps.
 
 Languages:
 - Spanish (Native)

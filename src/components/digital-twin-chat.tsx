@@ -89,13 +89,12 @@ export function DigitalTwinChat() {
   }
 
   return (
-    <section id="digital-twin" className="reveal section-panel section-delay-4">
-      <div className="section-heading">
-        <p className="eyebrow">AI Digital Twin</p>
-        <h2>Ask career questions in real time.</h2>
-      </div>
+    <section id="digital-twin" className="spec">
+      <p className="spec-label">AI Digital Twin</p>
+      <div className="spec-body">
+      <h2 className="spec-title">Ask career questions in real time.</h2>
 
-      <p className="section-text">
+      <p className="prose prose-lead">
         This assistant is grounded in Juan Pablo&apos;s profile and answers questions
         about his experience in GCP, Okta security, DevOps, and enterprise delivery.
       </p>
@@ -158,6 +157,7 @@ export function DigitalTwinChat() {
         </form>
 
         {error && <p className="chat-error">{error}</p>}
+      </div>
       </div>
     </section>
   );
